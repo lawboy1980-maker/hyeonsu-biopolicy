@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-28T19:10:37.089328+09:00",
+  "updated_at": "2026-11-29T03:49:16.927640+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-11-28T00:00:00+09:00",
-  "range_end": "2026-12-06T00:00:00+09:00",
+  "range_start": "2026-11-29T00:00:00+09:00",
+  "range_end": "2026-12-07T00:00:00+09:00",
   "today_count": 0,
-  "week_count": 4,
+  "week_count": 5,
   "events": [
     {
       "id": "31B25336-ACDA-458E-97FF-7D81E86E32C9",
@@ -39,6 +39,15 @@
       "title": "사진촬영",
       "start": "2026-12-03T00:00:00+09:00",
       "end": "2026-12-04T00:00:00+09:00",
+      "all_day": true,
+      "location": "",
+      "description": ""
+    },
+    {
+      "id": "A1AED956-D33D-4DC0-B33E-95F8F29C00B7",
+      "title": "정원 병원 충남대 소아 안과 12월 어느날",
+      "start": "2026-12-06T00:00:00+09:00",
+      "end": "2026-12-07T00:00:00+09:00",
       "all_day": true,
       "location": "",
       "description": ""
