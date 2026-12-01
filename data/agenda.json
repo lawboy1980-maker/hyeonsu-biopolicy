@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-01T06:12:19.638696+09:00",
+  "updated_at": "2026-12-01T19:40:04.128258+09:00",
   "timezone": "Asia/Seoul",
   "range_start": "2026-12-01T00:00:00+09:00",
   "range_end": "2026-12-09T00:00:00+09:00",
-  "today_count": 1,
+  "today_count": 0,
   "week_count": 8,
   "events": [
-    {
-      "id": "FBDF0864-248B-4DE9-822F-2F7C153A9320",
-      "title": "순원 점심",
-      "start": "2026-12-01T12:00:00+09:00",
-      "end": "2026-12-01T13:00:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "AB04EBA8-4E9C-4498-BB13-A01EC18721F8",
       "title": "기본계획 회의",
@@ -40,6 +31,15 @@
       "start": "2026-12-03T00:00:00+09:00",
       "end": "2026-12-04T00:00:00+09:00",
       "all_day": true,
+      "location": "",
+      "description": ""
+    },
+    {
+      "id": "FBDF0864-248B-4DE9-822F-2F7C153A9320",
+      "title": "순원 점심",
+      "start": "2026-12-04T12:00:00+09:00",
+      "end": "2026-12-04T13:00:00+09:00",
+      "all_day": false,
       "location": "",
       "description": ""
     },
