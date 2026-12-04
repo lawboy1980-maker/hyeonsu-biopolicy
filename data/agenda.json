@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-03T20:17:38.856077+09:00",
+  "updated_at": "2026-12-04T16:45:37.406899+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-03T00:00:00+09:00",
-  "range_end": "2026-12-11T00:00:00+09:00",
-  "today_count": 1,
+  "range_start": "2026-12-04T00:00:00+09:00",
+  "range_end": "2026-12-12T00:00:00+09:00",
+  "today_count": 2,
   "week_count": 6,
   "events": [
-    {
-      "id": "2C9735FB-9170-483E-B437-6D0B797AFB8C",
-      "title": "사진촬영",
-      "start": "2026-12-03T00:00:00+09:00",
-      "end": "2026-12-04T00:00:00+09:00",
-      "all_day": true,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "FBDF0864-248B-4DE9-822F-2F7C153A9320",
       "title": "순원 점심",
@@ -57,6 +48,15 @@
       "title": "규제회의. ai바이오",
       "start": "2026-12-08T10:00:00+09:00",
       "end": "2026-12-08T11:00:00+09:00",
+      "all_day": false,
+      "location": "",
+      "description": ""
+    },
+    {
+      "id": "C45AAA13-DBB8-4E8C-B5AD-5B522D4195E8",
+      "title": "점심(김준영실장님. 김경남센터장님)",
+      "start": "2026-12-11T12:00:00+09:00",
+      "end": "2026-12-11T13:00:00+09:00",
       "all_day": false,
       "location": "",
       "description": ""
