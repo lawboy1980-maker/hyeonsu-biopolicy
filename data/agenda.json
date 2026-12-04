@@ -1,30 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-04T16:45:37.406899+09:00",
+  "updated_at": "2026-12-05T01:51:43.702004+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-04T00:00:00+09:00",
-  "range_end": "2026-12-12T00:00:00+09:00",
-  "today_count": 2,
-  "week_count": 6,
+  "range_start": "2026-12-05T00:00:00+09:00",
+  "range_end": "2026-12-13T00:00:00+09:00",
+  "today_count": 0,
+  "week_count": 4,
   "events": [
-    {
-      "id": "FBDF0864-248B-4DE9-822F-2F7C153A9320",
-      "title": "순원 점심",
-      "start": "2026-12-04T12:00:00+09:00",
-      "end": "2026-12-04T13:00:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
-    {
-      "id": "1022CC86-B763-4011-9B73-07DECEDE519E",
-      "title": "조용래박사님 미팅",
-      "start": "2026-12-04T13:30:00+09:00",
-      "end": "2026-12-04T14:30:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "A1AED956-D33D-4DC0-B33E-95F8F29C00B7",
       "title": "정원 병원 충남대 소아 안과 12월 어느날",
