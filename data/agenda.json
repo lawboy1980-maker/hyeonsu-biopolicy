@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-09T11:27:59.769629+09:00",
+  "updated_at": "2026-12-10T01:22:33.960386+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-09T00:00:00+09:00",
-  "range_end": "2026-12-17T00:00:00+09:00",
-  "today_count": 1,
+  "range_start": "2026-12-10T00:00:00+09:00",
+  "range_end": "2026-12-18T00:00:00+09:00",
+  "today_count": 0,
   "week_count": 4,
   "events": [
-    {
-      "id": "BCB0AD0D-BA0D-41C0-8F66-5179354BAC19",
-      "title": "헤어컷",
-      "start": "2026-12-09T12:00:00+09:00",
-      "end": "2026-12-09T13:00:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "C45AAA13-DBB8-4E8C-B5AD-5B522D4195E8",
       "title": "점심(김준영실장님. 김경남센터장님)",
@@ -40,6 +31,15 @@
       "start": "2026-12-15T15:00:00+09:00",
       "end": "2026-12-15T16:00:00+09:00",
       "all_day": false,
+      "location": "",
+      "description": ""
+    },
+    {
+      "id": "A2AEC6D7-78EB-46BD-AB8D-97ACDE5CA868",
+      "title": "센터 회식",
+      "start": "2026-12-17T00:00:00+09:00",
+      "end": "2026-12-18T00:00:00+09:00",
+      "all_day": true,
       "location": "",
       "description": ""
     }
