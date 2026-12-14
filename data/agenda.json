@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-14T13:57:26.197847+09:00",
+  "updated_at": "2026-12-15T07:16:51.164459+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-14T00:00:00+09:00",
-  "range_end": "2026-12-22T00:00:00+09:00",
-  "today_count": 0,
+  "range_start": "2026-12-15T00:00:00+09:00",
+  "range_end": "2026-12-23T00:00:00+09:00",
+  "today_count": 1,
   "week_count": 6,
   "events": [
     {
