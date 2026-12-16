@@ -1,30 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-16T16:57:34.792352+09:00",
+  "updated_at": "2026-12-17T03:50:12.309310+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-16T00:00:00+09:00",
-  "range_end": "2026-12-24T00:00:00+09:00",
-  "today_count": 2,
-  "week_count": 6,
+  "range_start": "2026-12-17T00:00:00+09:00",
+  "range_end": "2026-12-25T00:00:00+09:00",
+  "today_count": 1,
+  "week_count": 4,
   "events": [
-    {
-      "id": "75433622-F554-483C-A3FD-5C1DEA89F561",
-      "title": "기본계획 부처보고",
-      "start": "2026-12-16T10:00:00+09:00",
-      "end": "2026-12-16T14:00:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
-    {
-      "id": "739CF236-F5A3-4453-841D-9869162C7854",
-      "title": "바파 교류회",
-      "start": "2026-12-16T14:00:00+09:00",
-      "end": "2026-12-16T15:00:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "A2AEC6D7-78EB-46BD-AB8D-97ACDE5CA868",
       "title": "센터 회식",
