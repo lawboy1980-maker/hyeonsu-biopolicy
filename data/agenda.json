@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-17T23:12:30.766341+09:00",
+  "updated_at": "2026-12-18T04:39:36.044672+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-17T00:00:00+09:00",
-  "range_end": "2026-12-25T00:00:00+09:00",
+  "range_start": "2026-12-18T00:00:00+09:00",
+  "range_end": "2026-12-26T00:00:00+09:00",
   "today_count": 1,
-  "week_count": 5,
+  "week_count": 4,
   "events": [
-    {
-      "id": "A2AEC6D7-78EB-46BD-AB8D-97ACDE5CA868",
-      "title": "센터 회식",
-      "start": "2026-12-17T00:00:00+09:00",
-      "end": "2026-12-18T00:00:00+09:00",
-      "all_day": true,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "B97EED53-5E7B-4149-9405-F583777F30D8",
       "title": "(자문) 대구첨복",
