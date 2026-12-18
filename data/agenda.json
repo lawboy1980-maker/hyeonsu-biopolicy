@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-18T20:07:41.632081+09:00",
+  "updated_at": "2026-12-19T02:38:26.054215+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-18T00:00:00+09:00",
-  "range_end": "2026-12-26T00:00:00+09:00",
-  "today_count": 1,
-  "week_count": 4,
+  "range_start": "2026-12-19T00:00:00+09:00",
+  "range_end": "2026-12-27T00:00:00+09:00",
+  "today_count": 0,
+  "week_count": 3,
   "events": [
-    {
-      "id": "B97EED53-5E7B-4149-9405-F583777F30D8",
-      "title": "(자문) 대구첨복",
-      "start": "2026-12-18T10:00:00+09:00",
-      "end": "2026-12-18T13:00:00+09:00",
-      "all_day": false,
-      "location": "서울비즈센터3호점",
-      "description": ""
-    },
     {
       "id": "7255C8E9-530A-4398-B4F3-AE3858609D77",
       "title": "차량점검",
