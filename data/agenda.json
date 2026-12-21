@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-21T16:10:37.267581+09:00",
+  "updated_at": "2026-12-22T02:49:06.901447+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-21T00:00:00+09:00",
-  "range_end": "2026-12-29T00:00:00+09:00",
+  "range_start": "2026-12-22T00:00:00+09:00",
+  "range_end": "2026-12-30T00:00:00+09:00",
   "today_count": 1,
-  "week_count": 4,
+  "week_count": 3,
   "events": [
-    {
-      "id": "7255C8E9-530A-4398-B4F3-AE3858609D77",
-      "title": "차량점검",
-      "start": "2026-12-21T09:00:00+09:00",
-      "end": "2026-12-21T10:00:00+09:00",
-      "all_day": false,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "ECCFA16C-039E-458D-8D3A-85FCBA099CAF",
       "title": "경북대",
