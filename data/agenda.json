@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-29T17:06:21.374235+09:00",
+  "updated_at": "2026-12-30T01:28:01.370122+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-29T00:00:00+09:00",
-  "range_end": "2027-01-06T00:00:00+09:00",
+  "range_start": "2026-12-30T00:00:00+09:00",
+  "range_end": "2027-01-07T00:00:00+09:00",
   "today_count": 0,
-  "week_count": 1,
+  "week_count": 2,
   "events": [
     {
       "id": "668AD64D-EA1B-45FD-91A8-7FAFE988F97B",
@@ -13,6 +13,15 @@
       "start": "2027-01-04T00:00:00+09:00",
       "end": "2027-01-05T00:00:00+09:00",
       "all_day": true,
+      "location": "",
+      "description": ""
+    },
+    {
+      "id": "2C2D1570-B0CB-41E6-A9A2-CDD0FA60EED2",
+      "title": "바파사업단 미팅",
+      "start": "2027-01-06T10:00:00+09:00",
+      "end": "2027-01-06T11:00:00+09:00",
+      "all_day": false,
       "location": "",
       "description": ""
     }
