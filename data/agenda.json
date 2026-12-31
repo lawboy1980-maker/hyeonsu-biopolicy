@@ -1,21 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-31T16:51:57.060056+09:00",
+  "updated_at": "2027-01-01T01:16:17.384152+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2026-12-31T00:00:00+09:00",
-  "range_end": "2027-01-08T00:00:00+09:00",
+  "range_start": "2027-01-01T00:00:00+09:00",
+  "range_end": "2027-01-09T00:00:00+09:00",
   "today_count": 0,
   "week_count": 2,
   "events": [
-    {
-      "id": "668AD64D-EA1B-45FD-91A8-7FAFE988F97B",
-      "title": "영규복귀 꽃선물",
-      "start": "2027-01-04T00:00:00+09:00",
-      "end": "2027-01-05T00:00:00+09:00",
-      "all_day": true,
-      "location": "",
-      "description": ""
-    },
     {
       "id": "2C2D1570-B0CB-41E6-A9A2-CDD0FA60EED2",
       "title": "바파사업단 미팅",
@@ -23,6 +14,15 @@
       "end": "2027-01-06T11:00:00+09:00",
       "all_day": false,
       "location": "",
+      "description": ""
+    },
+    {
+      "id": "16A91833-DEC6-49FF-91FC-2373C0B7E7AE",
+      "title": "운전면허증 찾기",
+      "start": "2027-01-08T00:00:00+09:00",
+      "end": "2027-01-09T00:00:00+09:00",
+      "all_day": true,
+      "location": "유성경찰서",
       "description": ""
     }
   ],
