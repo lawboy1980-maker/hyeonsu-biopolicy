@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at": "2027-01-01T21:33:28.326813+09:00",
+  "updated_at": "2027-01-02T05:47:14.679586+09:00",
   "timezone": "Asia/Seoul",
-  "range_start": "2027-01-01T00:00:00+09:00",
-  "range_end": "2027-01-09T00:00:00+09:00",
+  "range_start": "2027-01-02T00:00:00+09:00",
+  "range_end": "2027-01-10T00:00:00+09:00",
   "today_count": 0,
   "week_count": 2,
   "events": [
