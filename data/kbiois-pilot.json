@@ -1,9 +1,9 @@
 {
   "provider": "KBIOIS",
-  "generated_at": "2026-12-02T16:48:53.783625+00:00",
+  "generated_at": "2027-01-02T01:59:20.429880+00:00",
   "period": {
     "start": 2016,
-    "end": 2026
+    "end": 2027
   },
   "indicators": [
     {
@@ -1601,6 +1601,14 @@
       ]
     },
     {
+      "indicator": "production",
+      "year": 2027,
+      "messages": [
+        "INFO-200: 해당하는 데이터가 없습니다.",
+        "INFO-200: 해당하는 데이터가 없습니다."
+      ]
+    },
+    {
       "indicator": "companies",
       "year": 2026,
       "messages": [
@@ -1608,8 +1616,22 @@
       ]
     },
     {
+      "indicator": "companies",
+      "year": 2027,
+      "messages": [
+        "INFO-200: 해당하는 데이터가 없습니다."
+      ]
+    },
+    {
       "indicator": "workforce",
       "year": 2026,
+      "messages": [
+        "INFO-200: 해당하는 데이터가 없습니다."
+      ]
+    },
+    {
+      "indicator": "workforce",
+      "year": 2027,
       "messages": [
         "INFO-200: 해당하는 데이터가 없습니다."
       ]
